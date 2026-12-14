@@ -24,13 +24,23 @@ cd Fun-with-DeepFace
 pip install -r requirements.txt
 ```
 
-### 3️⃣ Run a Specific App
-Each app is inside its respective folder (e.g., `age`, `gender`, etc.). Navigate to the folder and run:
+### 3️⃣ Run an App
+Each app is a single Streamlit script in the repo root:
+
+| Script | What it does |
+| :--- | :--- |
+| `face.py` | Emotion detection |
+| `age.py` | Age estimation |
+| `gender.py` | Gender prediction |
+| `race.py` | Ethnicity prediction |
+| `verify.py` | Check whether two faces are the same person |
+| `filter.py` | Face beautification and filters |
+| `agefilter.py` | Age progression and regression |
+
 ```bash
-cd age
-streamlit run app.py
+streamlit run age.py
 ```
-Replace `age` with `gender`, `race`, `filter`, etc., to run other apps.
+
 ## ⚡ Usage
 - Upload an image using the Streamlit interface.
 - The model processes the image and provides predictions.
